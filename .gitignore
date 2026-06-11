@@ -1,0 +1,4 @@
+config.json
+lifeos.db
+__pycache__/
+*.pyc
